@@ -47,7 +47,18 @@
     "@deepseek-ai/schemastery": ">=3.18.1"
   },
   "peerDependenciesMeta": {
-    "@deepseek-ai/dsh-tools": { "optional": true },
-    "@deepseek-ai/schemastery": { "optional": true }
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    },
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "ci": {
+    "node": [
+      "test/engine.test.mjs",
+      "test/plugin.test.mjs"
+    ],
+    "python": []
   }
 }
